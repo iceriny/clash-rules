@@ -1,4 +1,5 @@
 payload:
+  - DOMAIN,builds.dotnet.microsoft.com
   - DOMAIN-SUFFIX,hushedge.com
   - DOMAIN-SUFFIX,fourhoi.com
   - DOMAIN-SUFFIX,neoforged.net
